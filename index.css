@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --font-mono: "Courier New", Courier, monospace;
+  --font-serif: "Georgia", serif;
+  --color-navy: #0f172a;
+  --color-brand-blue: #3b82f6;
+  --color-off-white: #f8fafc;
+}
+
+@layer base {
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #1e293b;
+  }
+}
+
+@layer components {
+  .data-grid-header {
+    @apply font-serif italic text-[12px] uppercase tracking-[0.05em] text-slate-500 border-b border-slate-200;
+  }
+
+  .mono {
+    @apply font-mono text-[13px];
+  }
+
+  .stat-card {
+    @apply border-l border-slate-200 transition-all duration-200 hover:bg-slate-50;
+  }
+}
